@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">Dictionary</string>
+    <string name="search_hint">Search English word</string>
+    <string name="recent_searches">Recent searches</string>
+    <string name="clear">Clear</string>
+    <string name="meanings_header">Meanings</string>
+    <string name="phonetics_header">Pronunciation</string>
+    <string name="synonyms_label">Synonyms</string>
+    <string name="antonyms_label">Antonyms</string>
+    <string name="example_format">Example: "%1$s"</string>
+    <string name="part_of_speech_unknown">Definition</string>
+    <string name="audio_pronunciation_label">Audio</string>
+    <string name="play_pronunciation_cd">Play pronunciation %1$s</string>
+    <string name="audio_play_error">Couldn\'t play audio</string>
+    <string name="retry">Retry</string>
+    <string name="favorites_title">Saved Words</string>
+    <string name="favorites_empty">No saved words yet. Tap the bookmark icon on any word to save it.</string>
+    <string name="added_to_favorites">Saved \"%1$s\" to bookmarks</string>
+    <string name="removed_from_favorites">Removed \"%1$s\" from bookmarks</string>
+    <string name="copied_to_clipboard">Copied definition for \"%1$s\"</string>
+    <string name="share_chooser_title">Share definition via</string>
+    <string name="tts_not_ready">Text-to-Speech is not available on this device</string>
+    <string name="speak_word_cd">Speak word</string>
+    <string name="toggle_favorite_cd">Toggle bookmark</string>
+    <string name="copy_definition_cd">Copy definition</string>
+    <string name="share_definition_cd">Share definition</string>
+    <string name="random_word_cd">Random word</string>
+    <string name="open_favorites_cd">Open saved words</string>
+</resources>
